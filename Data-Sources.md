@@ -70,3 +70,17 @@ Land use: [Multi-Resolution Land Characteristics Database](https://www.mrlc.gov/
 * [SANGIS](http://rdw.sandag.org/Account/gisdtview) For land use, etc. 
 * [Census Tracts](https://www.census.gov/geo/maps-data/data/cbf/cbf_tracts.html)
 * [CA US National Grid files for CA and AZ](https://usngcenter.org/fema-region-9/), and the [direct link to the shapefile](https://hub.sharedgeo.org/projects/USNG/data/CA_USNG/CA_USNG_UTM11.zip). 
+
+
+# Stream Flow
+
+[Analysis of Stream Flow and Precipitation in San Diego County](https://www.sandiegocounty.gov/content/dam/sdc/dpw/FLOOD_CONTROL/floodcontroldocuments/cosd_rainfall_distribution_study_2014.pdf)
+[San Diego Rainfall and River Levels](https://www.weather.gov/sgx/Hydro)
+[CA NV River Forecast Center](https://www.cnrfc.noaa.gov/river_data.php) Links to data for stream flow. 
+[San Diego Hydrology Manual](https://www.sandiegocounty.gov/content/sdc/dpw/flood/hydrologymanual.html). Has parameters for calculating runoff from different surfaces and soil types. 
+[The influence of precipitation and temperature on seasonal streamflow in California](http://scrippsscholars.ucsd.edu/dcayan/content/influence-precipitation-and-temperature-seasonal-streamflow-california-0) The author is a researcher at Scripps. 
+
+## Stream Flow Data
+
+* [ San Diego River at Fashion Valley](https://waterdata.usgs.gov/ca/nwis/uv?11023000)
+
